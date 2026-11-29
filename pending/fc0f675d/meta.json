@@ -1,0 +1,30 @@
+{
+  "id": "fc0f675d",
+  "name": "Arc Warden Portrait",
+  "category": "hero-icons",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "зеркальная броня",
+      "isNew": true,
+      "newAuthorUrl": "https://www.youtube.com/@yoshikawwa163/featured"
+    }
+  ],
+  "filenameBase": "Arc Warden Portrait",
+  "zip": {
+    "path": "pending/fc0f675d/Arc Warden Portrait.zip",
+    "sha": "ddae9cbe4d4fb89305b0c0c767a4c52128ba7eeb",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/fc0f675d/Arc Warden Portrait.webp",
+    "sha": "e882ac9974ac7274d021bad19f15ddf5dde58c4c",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1795903616506,
+  "ipFingerprint": "To8l-CTntnSDhUpX7YZzE2bI"
+}
