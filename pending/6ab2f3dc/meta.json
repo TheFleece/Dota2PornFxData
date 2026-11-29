@@ -1,0 +1,35 @@
+{
+  "id": "6ab2f3dc",
+  "name": "Mirana Nude",
+  "category": "heroes",
+  "heroName": "Mirana",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Fr0dech",
+      "isNew": false
+    },
+    {
+      "type": "source",
+      "url": "https://sfmlab.com/",
+      "isNew": false,
+      "direct": true
+    }
+  ],
+  "filenameBase": "Mirana Nude",
+  "zip": {
+    "path": "pending/6ab2f3dc/Mirana Nude.zip",
+    "sha": "3e4eab291c3de561882a1700eb69450413910a5d",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/6ab2f3dc/Mirana Nude.webp",
+    "sha": "471392f4a966b7efe19dcb1ff8dc45f8e5efbd3c",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1795960019893,
+  "ipFingerprint": "hYUUcHEgH5xcKCc78Lh1Q33R"
+}
