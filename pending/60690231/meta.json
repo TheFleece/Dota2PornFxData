@@ -1,0 +1,30 @@
+{
+  "id": "60690231",
+  "name": "Queen Of Pain Malenia",
+  "category": "heroes",
+  "heroName": "Queen of Pain",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "woldraks",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Queen Of Pain Malenia",
+  "zip": {
+    "path": "pending/60690231/Queen Of Pain Malenia.zip",
+    "sha": "b97d7c8bd166eb3b97746bb095e67ff8c469d21a",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/60690231/Queen Of Pain Malenia.webp",
+    "sha": "8e802bcb352645f02de24d622e04cda06bed10ff",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1795925529814,
+  "ipFingerprint": "WGyDl-0y_-vXg49ZOoIiYpgJ"
+}
