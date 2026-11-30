@@ -1,0 +1,32 @@
+{
+  "id": "5bc60075",
+  "name": "Black And White Hoodwink",
+  "category": "heroes",
+  "heroName": "Hoodwink",
+  "subcategory": null,
+  "tags": {
+    "effects": true,
+    "icons": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "Alowyy1",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Black And White Hoodwink",
+  "zip": {
+    "path": "pending/5bc60075/Black And White Hoodwink.zip",
+    "sha": "a475d2eda3fb52b76f50586f1e5fcc8d00c2cea9",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/5bc60075/Black And White Hoodwink.webp",
+    "sha": "1f23bbd93e17fcb75bce94c62f83ccd74ee307ca",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796045347683,
+  "ipFingerprint": "miJprc_zCvaeV6cIsKL931c6"
+}
