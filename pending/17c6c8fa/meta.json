@@ -4,7 +4,9 @@
   "category": "heroes",
   "heroName": "Queen of Pain",
   "subcategory": null,
-  "tags": {},
+  "tags": {
+    "adult": true
+  },
   "links": [
     {
       "type": "author",
