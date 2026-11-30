@@ -1,0 +1,33 @@
+{
+  "id": "30db7a4c",
+  "name": "Viper Hollow Purple",
+  "category": "heroes",
+  "heroName": "Viper",
+  "subcategory": null,
+  "tags": {
+    "effects": true,
+    "icons": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "archikun",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Viper Hollow Purple",
+  "zip": {
+    "path": "pending/30db7a4c/Viper Hollow Purple.zip",
+    "sha": "df4be028f54b599a9f978d8649269ccca156efe4",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/30db7a4c/Viper Hollow Purple.webp",
+    "sha": "d1d9212936ae1a6395b71eb62000ef52d18a753f",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796077684770,
+  "ipFingerprint": "FBWYCcXECHQ8arkt9xANZUAZ"
+}
