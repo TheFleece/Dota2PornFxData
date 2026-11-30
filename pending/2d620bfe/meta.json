@@ -1,0 +1,35 @@
+{
+  "id": "2d620bfe",
+  "name": "Ringmaster 42",
+  "category": "hero-sounds",
+  "heroName": "Ringmaster",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Липтон 7319",
+      "isNew": true,
+      "newAuthorUrl": ""
+    },
+    {
+      "type": "preview",
+      "url": "https://youtu.be/bahrnzmNss8",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Ringmaster 42",
+  "zip": {
+    "path": "pending/2d620bfe/Ringmaster 42.zip",
+    "sha": "eab58310ae51437883ef4930866e215d764aed58",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/2d620bfe/Ringmaster 42.webp",
+    "sha": "b9d31096bbae19f96647405f09c252d0361fb8f4",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796074263820,
+  "ipFingerprint": "QFzz-aRsA4EoyBFADygqn__B"
+}
