@@ -1,0 +1,32 @@
+{
+  "id": "509c62d3",
+  "name": "Necrophos Plagueweaver",
+  "category": "heroes",
+  "heroName": "Necrophos",
+  "subcategory": null,
+  "tags": {
+    "effects": true,
+    "icons": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "драг",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Necrophos Plagueweaver",
+  "zip": {
+    "path": "pending/509c62d3/Necrophos Plagueweaver.zip",
+    "sha": "8e9dc519b9df2dc61a88d394a27228ed5ee6f2cd",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/509c62d3/Necrophos Plagueweaver.webp",
+    "sha": "c7c7dc222c192b8a6ee16c9ac5842d1ae80e8529",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796035783680,
+  "ipFingerprint": "RAaLMB2Xu71b4NMvcbBETQxh"
+}
