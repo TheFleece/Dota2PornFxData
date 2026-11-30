@@ -1,0 +1,32 @@
+{
+  "id": "516a44b0",
+  "name": "Slark Viva La Zvezd",
+  "category": "heroes",
+  "heroName": "Slark",
+  "subcategory": null,
+  "tags": {
+    "effects": true,
+    "icons": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "драг",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Slark Viva La Zvezd",
+  "zip": {
+    "path": "pending/516a44b0/Slark Viva La Zvezd.zip",
+    "sha": "2cc530a1b77e90bfef860d28cddd856a0346fa47",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/516a44b0/Slark Viva La Zvezd.webp",
+    "sha": "a0eaedf87c94e98e7f00fbbdcbe0da1b090f8c1b",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796035920869,
+  "ipFingerprint": "RAaLMB2Xu71b4NMvcbBETQxh"
+}
