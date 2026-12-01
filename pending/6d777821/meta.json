@@ -1,0 +1,30 @@
+{
+  "id": "6d777821",
+  "name": "Sniper Terraria Sounds Sfx",
+  "category": "hero-sounds",
+  "heroName": "Sniper",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "668",
+      "isNew": true,
+      "newAuthorUrl": "https://t.me/bounage"
+    }
+  ],
+  "filenameBase": "Sniper Terraria Sounds Sfx",
+  "zip": {
+    "path": "pending/6d777821/Sniper Terraria Sounds Sfx.zip",
+    "sha": "31264f4bedf48ac10a4362637376e65c4998f4a9",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/6d777821/Sniper Terraria Sounds Sfx.webp",
+    "sha": "8ad319ccf08a40f1293d9485e55879c2b4078931",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796136710430,
+  "ipFingerprint": "28pT5dnn_fisg_BrQ5SF6r_z"
+}
