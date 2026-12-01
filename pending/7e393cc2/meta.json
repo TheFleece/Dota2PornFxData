@@ -1,0 +1,30 @@
+{
+  "id": "7e393cc2",
+  "name": "Kez Itachi",
+  "category": "heroes",
+  "heroName": "Kez",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "kostyan",
+      "isNew": true,
+      "newAuthorUrl": "https://t.me/PrivetKakNastroenie"
+    }
+  ],
+  "filenameBase": "Kez Itachi",
+  "zip": {
+    "path": "pending/7e393cc2/Kez Itachi.zip",
+    "sha": "deec872541da8bee19794b35ae5b070cf23f577d",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/7e393cc2/Kez Itachi.webp",
+    "sha": "4de8d7c4498586bcdd0626b2816cc0c795c5ee35",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796062529902,
+  "ipFingerprint": "oHgEKZGqJ1oE6n0p2Wpojd6i"
+}
