@@ -1,0 +1,32 @@
+{
+  "id": "275bec3c",
+  "name": "Anti Mage Serga Chapalov",
+  "category": "hero-icons",
+  "heroName": "Anti-Mage",
+  "subcategory": null,
+  "tags": {
+    "icons": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "Kaspolter",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Anti Mage Serga Chapalov",
+  "zip": {
+    "path": "pending/275bec3c/Anti Mage Serga Chapalov.zip",
+    "sha": "84b168f787b6baa467e244b257b13265e460530a",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/275bec3c/Anti Mage Serga Chapalov.webp",
+    "sha": "1a581222c1052ed913cc59b78e37cbf18e34b9a7",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796134801678,
+  "ipFingerprint": "RMxr8HEB2LcG4L9_R20MzkC9"
+}
