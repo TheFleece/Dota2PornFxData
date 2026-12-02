@@ -1,0 +1,31 @@
+{
+  "id": "c46e03a9",
+  "name": "Broodmother Basic Bee",
+  "category": "hero-items",
+  "heroName": "Broodmother",
+  "subcategory": null,
+  "tags": {
+    "spiderling": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "beedota",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Broodmother Basic Bee",
+  "zip": {
+    "path": "pending/c46e03a9/Broodmother Basic Bee.zip",
+    "sha": "0bd3214d8dcdc12543137e2de4f08cf4a21c2692",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/c46e03a9/Broodmother Basic Bee.webp",
+    "sha": "535391804fa4e6f463351b4926ead76d73b50388",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796206549345,
+  "ipFingerprint": "wm7d1ksGcMMWQfjQ1VjCfF7K"
+}
