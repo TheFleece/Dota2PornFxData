@@ -1,0 +1,32 @@
+{
+  "id": "53a18001",
+  "name": "Lifestealer Persona",
+  "category": "heroes",
+  "heroName": "Lifestealer",
+  "subcategory": null,
+  "tags": {
+    "effects": true,
+    "icons": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "J0nathan550",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Lifestealer Persona",
+  "zip": {
+    "path": "pending/53a18001/Lifestealer Persona.zip",
+    "sha": "e8aa44f759fb523c3f9aaa1a5b6a821518269f12",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/53a18001/Lifestealer Persona.webp",
+    "sha": "5c651df17cc85b8e7b2389ecf57740e9f2765763",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796299525687,
+  "ipFingerprint": "zAANH37i8PmUWRPu17bYQeAU"
+}
