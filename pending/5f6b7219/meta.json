@@ -1,0 +1,32 @@
+{
+  "id": "5f6b7219",
+  "name": "Tinker Ardalan Atomics",
+  "category": "heroes",
+  "heroName": "Tinker",
+  "subcategory": null,
+  "tags": {
+    "effects": true,
+    "icons": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "J0nathan550",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Tinker Ardalan Atomics",
+  "zip": {
+    "path": "pending/5f6b7219/Tinker Ardalan Atomics.zip",
+    "sha": "03b18c052a74156e99648568ef4bdbc076712f94",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/5f6b7219/Tinker Ardalan Atomics.webp",
+    "sha": "3083111668a8195e9aa0b2260cf393ac8593fa4f",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796305045624,
+  "ipFingerprint": "zAANH37i8PmUWRPu17bYQeAU"
+}
