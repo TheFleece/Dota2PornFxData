@@ -1,0 +1,32 @@
+{
+  "id": "8516dac7",
+  "name": "Sven Persona",
+  "category": "heroes",
+  "heroName": "Sven",
+  "subcategory": null,
+  "tags": {
+    "effects": true,
+    "icons": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "J0nathan550",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Sven Persona",
+  "zip": {
+    "path": "pending/8516dac7/Sven Persona.zip",
+    "sha": "74999c9cefd804699a200240dfb33d0caf6e0664",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/8516dac7/Sven Persona.webp",
+    "sha": "f8cd18987f5e9dd720a99d7a0c28270e823df4fb",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796300190420,
+  "ipFingerprint": "zAANH37i8PmUWRPu17bYQeAU"
+}
