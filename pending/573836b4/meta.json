@@ -1,0 +1,32 @@
+{
+  "id": "573836b4",
+  "name": "Lich Persona",
+  "category": "heroes",
+  "heroName": "Lich",
+  "subcategory": null,
+  "tags": {
+    "effects": true,
+    "icons": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "J0nathan550",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Lich Persona",
+  "zip": {
+    "path": "pending/573836b4/Lich Persona.zip",
+    "sha": "89dd2a0a9bc71c50f74d44e14d09905fea6e351f",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/573836b4/Lich Persona.webp",
+    "sha": "4cd24ceb548ddf1146ac984f3952ee8708f32f37",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796299815323,
+  "ipFingerprint": "zAANH37i8PmUWRPu17bYQeAU"
+}
