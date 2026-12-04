@@ -1,0 +1,35 @@
+{
+  "id": "2a913ad2",
+  "name": "Mega Kill By Tapich",
+  "category": "mega-kill",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "tapich",
+      "isNew": false
+    },
+    {
+      "type": "source",
+      "url": "https://youtu.be/444FXiYPGvk",
+      "isNew": false,
+      "direct": true
+    }
+  ],
+  "filenameBase": "Mega Kill By Tapich",
+  "zip": {
+    "path": "pending/2a913ad2/Mega Kill By Tapich.zip",
+    "sha": "e4a5d6b58f92c5578acf44b3632520aca7387359",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/2a913ad2/Mega Kill By Tapich.webp",
+    "sha": "766ab0d9cb56f9d6ccef4b12ce4464add984ddb3",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796422722376,
+  "ipFingerprint": "_T3gMyA-apIvth4oPBp5OYZz"
+}
