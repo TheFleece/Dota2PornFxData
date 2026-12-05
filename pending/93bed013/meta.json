@@ -1,0 +1,34 @@
+{
+  "id": "93bed013",
+  "name": "Sven Automaton Ru",
+  "category": "hero-sounds",
+  "heroName": "Sven",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Swin-РукаBlood",
+      "isNew": false
+    },
+    {
+      "type": "preview",
+      "url": "https://youtu.be/s0_ied8i_1Y",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Sven Automaton Ru",
+  "zip": {
+    "path": "pending/93bed013/Sven Automaton Ru.zip",
+    "sha": "46d5ab2a2e374e8d03a6e06cfb4e7af0d650d501",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/93bed013/Sven Automaton Ru.webp",
+    "sha": "814cacd0fc37a6a42b433f78f2d1016870aecc1f",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796424832331,
+  "ipFingerprint": "_7lK02nDoBlu-7-99eh-t1XO"
+}
