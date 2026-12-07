@@ -1,0 +1,29 @@
+{
+  "id": "2399e1dc",
+  "name": "Axe Ult I Wont Wake Up",
+  "category": "hero-sounds",
+  "heroName": "Axe",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "exolure",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Axe Ult I Wont Wake Up",
+  "zip": {
+    "path": "pending/2399e1dc/Axe Ult I Wont Wake Up.zip",
+    "sha": "51be533b575f95f750654b3ebd6a3c8b7f11963a",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/2399e1dc/Axe Ult I Wont Wake Up.webp",
+    "sha": "313a4694ff3a0ac08920f138181e62f993e9e64e",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796643180643,
+  "ipFingerprint": "Ob6bpD6v_nXsYkVICMZ7zCmr"
+}
