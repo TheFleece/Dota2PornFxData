@@ -1,0 +1,31 @@
+{
+  "id": "b477db17",
+  "name": "Crona",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "dispxrsion",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Crona",
+  "zip": {
+    "path": "pending/b477db17/Crona.zip",
+    "sha": "45a294cab2a23a181d8b39a45ac30f424fbf8586",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/b477db17/Crona.webp",
+    "sha": "c56efde72dd6955a6ce35683c454f2d10fd314d5",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796677869300,
+  "ipFingerprint": "s9X7KCQbrS-BHjYdmpct_KEO"
+}
