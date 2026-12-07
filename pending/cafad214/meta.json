@@ -1,0 +1,29 @@
+{
+  "id": "cafad214",
+  "name": "Arc Warden Onda Ult Sound",
+  "category": "hero-sounds",
+  "heroName": "Arc Warden",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "exolure",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Arc Warden Onda Ult Sound",
+  "zip": {
+    "path": "pending/cafad214/Arc Warden Onda Ult Sound.zip",
+    "sha": "195283d5a060cd4752c484de64f510119e613105",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/cafad214/Arc Warden Onda Ult Sound.webp",
+    "sha": "6b33cdbb42d9d78b6acf23b6e588e808be87afb2",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796643334348,
+  "ipFingerprint": "Ob6bpD6v_nXsYkVICMZ7zCmr"
+}
