@@ -1,0 +1,31 @@
+{
+  "id": "7238fe99",
+  "name": "Doll Doll Doll",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "dispxrsion",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Doll Doll Doll",
+  "zip": {
+    "path": "pending/7238fe99/Doll Doll Doll.zip",
+    "sha": "f41f18f72bdbed866335532f0e7ec00946d7e6c5",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/7238fe99/Doll Doll Doll.webp",
+    "sha": "98b8bd6d54dd834a38cb5657b35ec74d0f85f3bf",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796677795998,
+  "ipFingerprint": "s9X7KCQbrS-BHjYdmpct_KEO"
+}
