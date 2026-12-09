@@ -1,0 +1,35 @@
+{
+  "id": "13c22178",
+  "name": "Troll Warlord Seregapirat Ult",
+  "category": "hero-sounds",
+  "heroName": "Troll Warlord",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "krinj",
+      "isNew": true,
+      "newAuthorUrl": "https://steamcommunity.com/id/xkrinj/"
+    },
+    {
+      "type": "preview",
+      "url": "https://youtube.com/shorts/9ZqMTsRGkiI?feature=share",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Troll Warlord Seregapirat Ult",
+  "zip": {
+    "path": "pending/13c22178/Troll Warlord Seregapirat Ult.zip",
+    "sha": "87955536f040fa4e9e4a8d59816dba8ca87cc1a1",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/13c22178/Troll Warlord Seregapirat Ult.webp",
+    "sha": "5e3e49400371e0fe042892bcb134af0a65cfc059",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796821963317,
+  "ipFingerprint": "N0wL_q6554X-D4KU0touDXyY"
+}
