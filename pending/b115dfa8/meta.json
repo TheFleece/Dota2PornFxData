@@ -1,10 +1,12 @@
 {
   "id": "b115dfa8",
   "name": "Nobuybackhud",
-  "category": "huds",
+  "category": "parts",
   "heroName": null,
-  "subcategory": null,
-  "tags": {},
+  "subcategory": "misc",
+  "tags": {
+    "css": true
+  },
   "links": [
     {
       "type": "author",
