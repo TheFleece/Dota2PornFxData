@@ -1,0 +1,33 @@
+{
+  "id": "ceb287aa",
+  "name": "Arc Warden Blue Emperor",
+  "category": "heroes",
+  "heroName": "Arc Warden",
+  "subcategory": null,
+  "tags": {
+    "icons": true,
+    "effects": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "Kaiser",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Arc Warden Blue Emperor",
+  "zip": {
+    "path": "pending/ceb287aa/Arc Warden Blue Emperor.zip",
+    "sha": "2e2a5c3dcbcbe6b4d5f85a7fa611b67f0de7667e",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/ceb287aa/Arc Warden Blue Emperor.webp",
+    "sha": "61e10926a341e86bba4c67f00cdb5b68cc85d09f",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796908794630,
+  "ipFingerprint": "_QZHVcaKgYqlqXqjUsG_TBPZ"
+}
