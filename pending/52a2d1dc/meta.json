@@ -1,0 +1,31 @@
+{
+  "id": "52a2d1dc",
+  "name": "Sssnake",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "dispxrsion",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Sssnake",
+  "zip": {
+    "path": "pending/52a2d1dc/Sssnake.zip",
+    "sha": "3b39ca798b1236244b57b8d5343e658e44da7198",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/52a2d1dc/Sssnake.webp",
+    "sha": "e977056989c4775e05e90f9b0986564f26b1c5a9",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796897449306,
+  "ipFingerprint": "26M73SV6vNFxyEX9vDPZ_Ums"
+}
