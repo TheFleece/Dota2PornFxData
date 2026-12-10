@@ -1,0 +1,29 @@
+{
+  "id": "6c6e4fc9",
+  "name": "Rubick Arcana Ru",
+  "category": "hero-sounds",
+  "heroName": "Rubick",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Swin-РукаBlood",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Rubick Arcana Ru",
+  "zip": {
+    "path": "pending/6c6e4fc9/Rubick Arcana Ru.zip",
+    "sha": "7042bc7d298cf8d01bcb2c4ec30ffc00a94a1097",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/6c6e4fc9/Rubick Arcana Ru.webp",
+    "sha": "2baf2b7c5da48e93d8aecf625b522fe61822da82",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796856325049,
+  "ipFingerprint": "_7lK02nDoBlu-7-99eh-t1XO"
+}
