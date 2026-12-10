@@ -1,0 +1,31 @@
+{
+  "id": "13b54d32",
+  "name": "Crystal Game Accept",
+  "category": "parts",
+  "heroName": null,
+  "subcategory": "misc",
+  "tags": {
+    "css": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "YZT",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Crystal Game Accept",
+  "zip": {
+    "path": "pending/13b54d32/Crystal Game Accept.zip",
+    "sha": "699996bd5f367088ea0f8105a66beeb07ff1ea17",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/13b54d32/Crystal Game Accept.webp",
+    "sha": "8a0d8f4a41bdc8463d448af28350d53d47de6c28",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796831944919,
+  "ipFingerprint": "TrylAp0JyUEAdVABlSwAAqjb"
+}
