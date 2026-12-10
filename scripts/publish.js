@@ -171,7 +171,8 @@ function isSafeHttpsUrl(str) {
   if (!str || str.length > MAX_URL_LEN) return false;
   if (UNSAFE_URL_CHARS_RE.test(str)) return false;
   try {
-    return new URL(str).protocol === "https:";
+    const u = new URL(str);
+    return u.protocol === "https:" && !u.username && !u.password;
   } catch {
     return false;
   }
