@@ -703,8 +703,16 @@ function publishUpdate(id, meta, constants, mods, ledger = new Set()) {
 
   const entry = findModEntry(mods, meta.category, upd.name);
   assertField(entry, `The mod "${upd.name}" no longer exists in category "${meta.category}"`);
+  // A mod with styles has no file of its own: an update names the style whose file it replaces.
+  let target = entry;
+  if (upd.style !== undefined) {
+    assertField(typeof upd.style === "string" && upd.style.length > 0 && upd.style.length <= MAX_STYLE_LABEL_LEN, "Invalid update style");
+    assertField(Array.isArray(entry.styles), `The mod "${upd.name}" has no styles`);
+    target = entry.styles.find((st) => st && st.label === upd.style);
+    assertField(target, `The mod "${upd.name}" has no style "${upd.style}"`);
+  }
   assertField(
-    typeof entry.file === "string" && /^[^\\/]+\.zip$/i.test(entry.file) && !entry.file.includes(".."),
+    typeof target.file === "string" && /^[^\\/]+\.zip$/i.test(target.file) && !target.file.includes(".."),
     "This mod's file is hosted externally and can't be replaced by an update"
   );
 
@@ -713,9 +721,9 @@ function publishUpdate(id, meta, constants, mods, ledger = new Set()) {
   assertField(fs.existsSync(srcZipAbs), "Source zip missing in DATA repo checkout");
   assertField(fs.existsSync(srcPreviewAbs), "Source preview missing in DATA repo checkout");
 
-  const fileBase = entry.file.replace(/\.zip$/i, "");
-  const newPreviewName = typeof entry.preview === "string" && /^[^\\/]+\.webp$/i.test(entry.preview)
-    ? entry.preview
+  const fileBase = target.file.replace(/\.zip$/i, "");
+  const newPreviewName = typeof target.preview === "string" && /^[^\\/]+\.webp$/i.test(target.preview)
+    ? target.preview
     : `${fileBase}.webp`;
 
   const sentLinks = [];
@@ -760,8 +768,8 @@ function publishUpdate(id, meta, constants, mods, ledger = new Set()) {
   const finalTags = { ...metaTags, ...keptHidden };
   if (Object.keys(finalTags).length) entry.tags = finalTags;
   else delete entry.tags;
-  const oldPreviewName = typeof entry.preview === "string" ? entry.preview : null;
-  entry.preview = newPreviewName;
+  const oldPreviewName = typeof target.preview === "string" ? target.preview : null;
+  target.preview = newPreviewName;
   if (finalLinks.length) entry.links = finalLinks;
   else delete entry.links;
   entry.meta = {
@@ -773,7 +781,7 @@ function publishUpdate(id, meta, constants, mods, ledger = new Set()) {
 
   const previewAbs = path.join(MAIN_DIR, `assets/previews/${meta.category}/${newPreviewName}`);
   fs.mkdirSync(path.dirname(previewAbs), { recursive: true });
-  placeZip(meta.category, entry.file, srcZipAbs);
+  placeZip(meta.category, target.file, srcZipAbs);
   fs.copyFileSync(srcPreviewAbs, previewAbs);
   if (oldPreviewName && oldPreviewName !== newPreviewName && /^[^\\/]+$/.test(oldPreviewName) && !oldPreviewName.includes("..")) {
     fs.rmSync(path.join(MAIN_DIR, `assets/previews/${meta.category}/${oldPreviewName}`), { force: true });

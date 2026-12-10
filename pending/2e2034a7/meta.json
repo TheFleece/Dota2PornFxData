@@ -1,0 +1,41 @@
+{
+  "id": "2e2034a7",
+  "name": "Grid Blocks Trees Radiant Dire",
+  "category": "trees",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Harlord",
+      "isNew": false,
+      "locked": true
+    },
+    {
+      "type": "modded",
+      "url": "Fleece",
+      "isNew": false,
+      "locked": true
+    }
+  ],
+  "filenameBase": "Grid Blocks Trees Radiant Dire Wood",
+  "zip": {
+    "path": "pending/2e2034a7/Grid Blocks Trees Radiant Dire Wood.zip",
+    "sha": "3ebb9b609bb9bed2a8636b99a7dcbf1666b9df89",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/2e2034a7/Grid Blocks Trees Radiant Dire Wood.webp",
+    "sha": "b66d6a18dcf870d5ebb5a307a392d3074ad84574",
+    "ext": "webp"
+  },
+  "update": {
+    "name": "Grid Blocks Trees Radiant Dire",
+    "style": "Wood",
+    "file": "Grid Blocks Trees Radiant Dire Wood.zip",
+    "preview": "Grid Blocks Trees Radiant Dire Wood.webp"
+  },
+  "status": "pending",
+  "createdAt": 1796924715887
+}
