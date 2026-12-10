@@ -1,0 +1,30 @@
+{
+  "id": "b115dfa8",
+  "name": "Nobuybackhud",
+  "category": "huds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Anonymous",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Nobuybackhud",
+  "zip": {
+    "path": "pending/b115dfa8/Nobuybackhud.zip",
+    "sha": "7a83d594319b46b01edcea3ad30e125754cffd87",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/b115dfa8/Nobuybackhud.webp",
+    "sha": "e9acb61fd8e5fe22304882b355fb39e3e5af297a",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796912127262,
+  "ipFingerprint": "uRL6-jfw-ILx1oFQy0wE5n9R"
+}
