@@ -1,0 +1,31 @@
+{
+  "id": "a62a7a80",
+  "name": "Jason Voorhees",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "image": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "bledina",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Jason Voorhees",
+  "zip": {
+    "path": "pending/a62a7a80/Jason Voorhees.zip",
+    "sha": "966c2454d5d2a6dccc3e5d3052bcfac17aac695f",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/a62a7a80/Jason Voorhees.webp",
+    "sha": "097746fd7b9261c1db22683bf12ac5fdefac636f",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796884922242,
+  "ipFingerprint": "TFsXgQRec923vQ8_DBZbUCt0"
+}
