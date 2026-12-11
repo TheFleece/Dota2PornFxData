@@ -1,0 +1,41 @@
+{
+  "id": "a1c3e5f7",
+  "name": "Grid Blocks Trees v2",
+  "category": "trees",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Harlord",
+      "isNew": false,
+      "locked": true
+    },
+    {
+      "type": "modded",
+      "url": "Fleece",
+      "isNew": false,
+      "locked": true
+    }
+  ],
+  "filenameBase": "Grid Blocks Trees v2 Green",
+  "zip": {
+    "path": "pending/a1c3e5f7/Grid Blocks Trees v2 Green.zip",
+    "sha": "a393ceba91c7a534503e4dd787fcba63700a27ba",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/a1c3e5f7/Grid Blocks Trees v2 Green.webp",
+    "sha": "c9370bacfdac0616051a7d6cd464802f1aed93a8",
+    "ext": "webp"
+  },
+  "update": {
+    "name": "Grid Blocks Trees v2",
+    "style": "Green",
+    "file": "Grid Blocks Trees v2 Green.zip",
+    "preview": "Grid Blocks Trees v2 Green.webp"
+  },
+  "status": "pending",
+  "createdAt": 1796975140194
+}
