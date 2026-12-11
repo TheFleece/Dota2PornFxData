@@ -705,10 +705,35 @@ function publishUpdate(id, meta, constants, mods, ledger = new Set()) {
   assertField(entry, `The mod "${upd.name}" no longer exists in category "${meta.category}"`);
   // A mod with styles has no file of its own: an update names the style whose file it replaces.
   let target = entry;
+  let newStyle = false;
   if (upd.style !== undefined) {
     assertField(typeof upd.style === "string" && upd.style.length > 0 && upd.style.length <= MAX_STYLE_LABEL_LEN, "Invalid update style");
     assertField(Array.isArray(entry.styles), `The mod "${upd.name}" has no styles`);
     target = entry.styles.find((st) => st && st.label === upd.style);
+    if (!target && upd.newStyle === true) {
+      // A new style for a mod that has fewer than the most: its own file, named after the mod and the style.
+      const label = upd.style.trim();
+      assertField(label === upd.style && STYLE_LABEL_RE.test(label), "Invalid update style");
+      assertField(
+        !entry.styles.some((st) => st && typeof st.label === "string" && st.label.toLowerCase() === label.toLowerCase()),
+        "Style names must be different"
+      );
+      assertField(entry.styles.length < MAX_STYLES_PER_MOD, `A mod can have at most ${MAX_STYLES_PER_MOD} styles`);
+      const colors = Array.isArray(upd.colors) ? upd.colors.map((c) => String(c).toLowerCase()) : [];
+      assertField(colors.length >= 1 && colors.length <= 2 && colors.every((c) => HEX_COLOR_RE.test(c)), "Invalid style color");
+      assertField(fs.existsSync(path.join(DATA_DIR, meta.zip.path)), "Source zip missing in DATA repo checkout");
+      const base = resolveUniqueFilenameBase(
+        MAIN_DIR,
+        meta.category,
+        sanitizeFilename(`${entry.name} ${label}`),
+        "webp",
+        [""],
+        [path.join(DATA_DIR, meta.zip.path)],
+        mods
+      );
+      target = { label, color: colorsToCss(colors), preview: `${base}.webp`, file: `${base}.zip` };
+      newStyle = true;
+    }
     assertField(target, `The mod "${upd.name}" has no style "${upd.style}"`);
   }
   assertField(
@@ -768,7 +793,9 @@ function publishUpdate(id, meta, constants, mods, ledger = new Set()) {
   const finalTags = { ...metaTags, ...keptHidden };
   if (Object.keys(finalTags).length) entry.tags = finalTags;
   else delete entry.tags;
-  const oldPreviewName = typeof target.preview === "string" ? target.preview : null;
+  // a new style joins the mod only now, after everything above passed
+  if (newStyle) entry.styles.push(target);
+  const oldPreviewName = newStyle ? null : typeof target.preview === "string" ? target.preview : null;
   target.preview = newPreviewName;
   if (finalLinks.length) entry.links = finalLinks;
   else delete entry.links;
