@@ -1,0 +1,44 @@
+{
+  "id": "e4f6a8c1",
+  "name": "Necrophos Scream",
+  "category": "heroes",
+  "heroName": "Necrophos",
+  "subcategory": null,
+  "tags": {
+    "effects": true,
+    "icons": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "Fleece",
+      "isNew": false,
+      "locked": true
+    },
+    {
+      "type": "author",
+      "url": "inher1ted",
+      "isNew": false,
+      "locked": true
+    }
+  ],
+  "filenameBase": "Necrophos Scream",
+  "zip": {
+    "path": "pending/e4f6a8c1/Necrophos Scream.zip",
+    "sha": "042a9588f7576dceaed82399b0f4160132e85ccf",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/e4f6a8c1/Necrophos Scream.webp",
+    "sha": "16e2bb00a1427f78d7c558e21a13e543a8633948",
+    "ext": "webp"
+  },
+  "update": {
+    "name": "Necrophos Scream",
+    "style": "Original voice",
+    "file": "Necrophos Scream.zip",
+    "preview": "Necrophos Scream.webp"
+  },
+  "status": "pending",
+  "createdAt": 1796979776382
+}

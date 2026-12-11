@@ -1,0 +1,44 @@
+{
+  "id": "f5a7c9e2",
+  "name": "Necrophos Scream",
+  "category": "heroes",
+  "heroName": "Necrophos",
+  "subcategory": null,
+  "tags": {
+    "effects": true,
+    "icons": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "Fleece",
+      "isNew": false,
+      "locked": true
+    },
+    {
+      "type": "author",
+      "url": "inher1ted",
+      "isNew": false,
+      "locked": true
+    }
+  ],
+  "filenameBase": "Necrophos Scream Russian voice",
+  "zip": {
+    "path": "pending/f5a7c9e2/Necrophos Scream Russian voice.zip",
+    "sha": "d5863a024eaf590110b0ea02193bc76641240f4f",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/f5a7c9e2/Necrophos Scream Russian voice.webp",
+    "sha": "16e2bb00a1427f78d7c558e21a13e543a8633948",
+    "ext": "webp"
+  },
+  "update": {
+    "name": "Necrophos Scream",
+    "style": "Russian voice",
+    "file": "Necrophos Scream Russian voice.zip",
+    "preview": "Necrophos Scream Russian voice.webp"
+  },
+  "status": "pending",
+  "createdAt": 1796979776499
+}
